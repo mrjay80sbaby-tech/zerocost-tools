@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fixing JSON errors, fast — ZeroCost Tools Guide</title>
+<meta name="description" content="The five errors behind most JSON failures, how to read the error position, and a workflow that finds the problem in minutes.">
+<link rel="canonical" href="https://zerocost-tools-visionary-volume.vercel.app/guide-json-errors.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fixing JSON errors, fast — ZeroCost Tools Guide">
+<meta property="og:description" content="The five errors behind most JSON failures, how to read the error position, and a workflow that finds the problem in minutes.">
+<meta property="og:url" content="https://zerocost-tools-visionary-volume.vercel.app/guide-json-errors.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fixing JSON errors, fast — ZeroCost Tools Guide">
+<meta name="twitter:description" content="The five errors behind most JSON failures, how to read the error position, and a workflow that finds the problem in minutes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234f8cff'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script>
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9116006160856907" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html"><span class="logo-mark">Z</span>ZeroCost&nbsp;<span>Tools</span></a>
+    <nav class="main-nav">
+      <a href="index.html#tools">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="pro-area">
+      <a class="btn btn-pro" data-pro-cta data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Go Pro — no ads + batch tools, $9 one-time</a>
+      <span class="pro-badge" data-pro-badge hidden>&#9733; Pro active</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="ad-slot ad-leaderboard" data-slot="leaderboard"></div>
+<h1>Fixing JSON errors, fast</h1>
+<p class="lede">Almost every JSON failure is one of five small mistakes. Find the first one, fix it, and re-check — the rest are usually downstream noise.</p>
+<section class="content-section">
+    <h2>What JSON actually requires</h2>
+    <p>JSON is strict on purpose. Keys must be in double quotes. Strings must be in double quotes. Commas separate items but never trail the last one. Objects use curly braces, arrays use square brackets, and every opener needs its closer.</p>
+    <p>That strictness is why a file can look fine and still fail: one character out of place breaks the whole parse. The parser stops at the first problem it hits, so fix errors one at a time from the top.</p>
+  </section>
+<section class="content-section">
+    <h2>The five usual suspects</h2>
+    <p>Trailing commas: a comma after the last item in an object or array. Remove it.</p>
+    <p>Single quotes: JSON only accepts double quotes around keys and strings. Replace them.</p>
+    <p>Unquoted keys: {name: "Ann"} is not JSON. It must be {"name": "Ann"}.</p>
+    <p>Missing or extra brackets: count openers and closers. An unclosed array or a stray brace is the most common structural failure.</p>
+    <p>Bad values: words like undefined or NaN, or a date written bare, are not valid JSON values. Use null, a number, a quoted string, true, or false.</p>
+  </section>
+<section class="content-section">
+    <h2>Reading the error position</h2>
+    <p>A parser reports the line and column of the first character it could not accept. Start looking exactly there — and one character before it. A missing comma after an item, for example, is reported at the start of the next item, not at the gap itself.</p>
+    <p>If the position points at the very end of the file, something earlier is unclosed: a missing bracket or quote that swallowed the rest of the document.</p>
+  </section>
+<section class="content-section">
+    <h2>A workflow that works</h2>
+    <p>Paste the JSON into the <a href="json-formatter.html">JSON Formatter</a> and hit Validate. Read the first error position. Fix that one thing. Validate again. Repeat until it passes, then Format for reading or Minify for sending.</p>
+    <p>For a huge file, cut it in half and validate each half. The half that fails holds the error. Repeat until the problem is small enough to see.</p>
+  </section>
+<section class="content-section">
+    <h2>Format or minify</h2>
+    <p>Format when a human will read or edit the file: indented, one item per line. Minify when a machine will receive it: one line, no wasted spaces. Same data either way — only the whitespace changes.</p>
+  </section>
+<div class="ad-slot ad-incontent" data-slot="incontent"></div>
+<div class="ad-slot ad-bottom" data-slot="bottom"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h4>Tools</h4>
+        <ul>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="qr-generator.html">QR Code Generator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="json-formatter.html">JSON Formatter</a></li>
+        <li><a href="case-converter.html">Case Converter</a></li>
+        <li><a href="base64.html">Base64 Encoder / Decoder</a></li>
+        <li><a href="unit-converter.html">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="guides.html">Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Tools run 100% in your browser — nothing is uploaded.</p>
+    <p class="foot-copy">&copy; 2026 ZeroCost Tools. Free online tools. No sign-up, no tracking of your content.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Compressor — Compress JPG & PNG Online Free</title>
+<meta name="description" content="Compress JPG and PNG images online for free, right in your browser. Quality slider, size cap, before/after sizes. Pro unlocks batch compression. Nothing is uploaded.">
+<link rel="canonical" href="https://zerocost-tools-visionary-volume.vercel.app/image-compressor.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Image Compressor — Compress JPG & PNG Online Free">
+<meta property="og:description" content="Compress JPG and PNG images online for free, right in your browser. Quality slider, size cap, before/after sizes. Pro unlocks batch compression. Nothing is uploaded.">
+<meta property="og:url" content="https://zerocost-tools-visionary-volume.vercel.app/image-compressor.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image Compressor — Compress JPG & PNG Online Free">
+<meta name="twitter:description" content="Compress JPG and PNG images online for free, right in your browser. Quality slider, size cap, before/after sizes. Pro unlocks batch compression. Nothing is uploaded.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234f8cff'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script>
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9116006160856907" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html"><span class="logo-mark">Z</span>ZeroCost&nbsp;<span>Tools</span></a>
+    <nav class="main-nav">
+      <a href="index.html#tools">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="pro-area">
+      <a class="btn btn-pro" data-pro-cta data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Go Pro — no ads + batch tools, $9 one-time</a>
+      <span class="pro-badge" data-pro-badge hidden>&#9733; Pro active</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="ad-slot ad-leaderboard" data-slot="leaderboard"></div>
+<h1>Image Compressor</h1>
+<p class="lede">Shrink images for the web, email or forms — compression happens on your device with the Canvas API, so your photos are never uploaded anywhere.</p>
+<section class="tool-card">
+    <div class="dropzone" id="ic-drop" role="button" tabindex="0">
+      <strong>Drag &amp; drop images here</strong><br>
+      or click to choose — JPG and PNG, processed on your device
+      <input type="file" id="ic-file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+    </div>
+    <div class="field-row" style="margin-top:16px">
+      <div>
+        <label for="ic-quality">Quality: <span id="ic-quality-val">80</span>%</label>
+        <input type="range" id="ic-quality" min="10" max="100" value="80">
+      </div>
+      <div>
+        <label for="ic-maxdim">Max dimension</label>
+        <select id="ic-maxdim">
+          <option value="0">Keep original size</option>
+          <option value="1920">1920 px</option>
+          <option value="1280" selected>1280 px</option>
+          <option value="1024">1024 px</option>
+          <option value="800">800 px</option>
+        </select>
+      </div>
+    </div>
+    <div class="pro-gate" id="ic-gate" hidden>
+      <strong>Batch mode is a Pro feature.</strong>
+      <span id="ic-gate-text">You added several images — free mode compresses the first one.</span>
+      <a data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Unlock Pro — $9 one-time</a>
+      to compress them all at once.
+    </div>
+    <div id="ic-list"></div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="ic-all" hidden>Download all</button>
+      <span class="msg" id="ic-msg"></span>
+    </div>
+    <p class="muted" style="font-size:.9rem">Tip: your browser may ask to allow multiple downloads the first time you use Download all.</p>
+  </section>
+<div class="ad-slot ad-incontent" data-slot="incontent"></div>
+<section class="content-section">
+    <h2>How to use</h2>
+    <ol>
+      <li>Drag images onto the box, or click it to pick files from your device.</li>
+      <li>Set the quality (80% is the sweet spot for photos) and an optional maximum dimension to shrink oversized images.</li>
+      <li>Compare the before and after sizes under each preview, then download the compressed file.</li>
+      <li>With Pro, add as many images as you like and use <strong>Download all</strong> to save the whole batch.</li>
+    </ol>
+  </section>
+<section class="content-section">
+    <h2>FAQ</h2>
+    <details><summary>Are my images uploaded to a server?</summary><p>No. Compression runs locally with the Canvas API in your browser. Your images never leave your device.</p></details>
+    <details><summary>Why did my PNG stay a PNG?</summary><p>PNG inputs are exported as PNG to preserve transparency. JPG and WebP inputs export as JPG; the quality slider applies to JPG output.</p></details>
+    <details><summary>What does batch mode do?</summary><p>Pro removes the one-image limit: drop a whole set of images, compress them all with the same settings, download them one by one or all at once.</p></details>
+      <details><summary>Does compression lower quality?</summary><p>It can — that is the trade. Pick a max dimension close to where the image will be shown, and compare the result before downloading.</p></details>
+    <details><summary>JPG or PNG?</summary><p>Photos compress best as JPG. Graphics with sharp text or transparency stay sharper as PNG.</p></details>
+    <details><summary>Are my photos uploaded anywhere?</summary><p>No. The image is processed in your browser tab and never leaves your device.</p></details>
+</section>
+<section class="content-section">
+    <h2>Good uses</h2>
+    <ul>
+      <li><strong>Email and upload limits:</strong> shrink a phone photo to fit attachment and form size caps.</li>
+      <li><strong>Faster pages:</strong> smaller images load faster on a portfolio or shop page.</li>
+      <li><strong>Right-size for the job:</strong> a 1280 px image is plenty for a web page; keep the original for print.</li>
+    </ul>
+  </section>
+<section class="content-section">
+    <h2>Related tools</h2>
+    <div class="related">
+      <a href="qr-generator.html">QR Code Generator</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="password-generator.html">Password Generator</a>
+    </div>
+  </section>
+<div class="ad-slot ad-bottom" data-slot="bottom"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h4>Tools</h4>
+        <ul>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="qr-generator.html">QR Code Generator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="json-formatter.html">JSON Formatter</a></li>
+        <li><a href="case-converter.html">Case Converter</a></li>
+        <li><a href="base64.html">Base64 Encoder / Decoder</a></li>
+        <li><a href="unit-converter.html">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="guides.html">Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Tools run 100% in your browser — nothing is uploaded.</p>
+    <p class="foot-copy">&copy; 2026 ZeroCost Tools. Free online tools. No sign-up, no tracking of your content.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+function formatBytes(b) {
+  if (!b) return "0 B";
+  var units = ["B", "KB", "MB", "GB"];
+  var i = Math.min(units.length - 1, Math.floor(Math.log(b) / Math.log(1024)));
+  return parseFloat((b / Math.pow(1024, i)).toFixed(2)) + " " + units[i];
+}
+function loadImageEl(file) {
+  return new Promise(function (resolve, reject) {
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    img.onload = function () { resolve({ img: img, url: url }); };
+    img.onerror = function () { URL.revokeObjectURL(url); reject(new Error("unreadable")); };
+    img.src = url;
+  });
+}
+function compressImage(file, quality, maxDim) {
+  return loadImageEl(file).then(function (o) {
+    var img = o.img;
+    var w = img.naturalWidth, h = img.naturalHeight;
+    var scale = 1;
+    if (maxDim > 0) scale = Math.min(1, maxDim / Math.max(w, h));
+    var cw = Math.max(1, Math.round(w * scale));
+    var ch = Math.max(1, Math.round(h * scale));
+    var canvas = document.createElement("canvas");
+    canvas.width = cw; canvas.height = ch;
+    var ctx = canvas.getContext("2d");
+    var type = file.type === "image/png" ? "image/png" : "image/jpeg";
+    if (type === "image/jpeg") { ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, cw, ch); }
+    ctx.drawImage(img, 0, 0, cw, ch);
+    URL.revokeObjectURL(o.url);
+    return new Promise(function (resolve) {
+      canvas.toBlob(function (blob) {
+        resolve({ blob: blob, url: URL.createObjectURL(blob), type: type, width: cw, height: ch });
+      }, type, quality);
+    });
+  });
+}
+var IS_PRO = window.ZCT && ZCT.isPro();
+var icFiles = [];
+var icResults = [];
+var icFileInput = document.getElementById("ic-file");
+var icDrop = document.getElementById("ic-drop");
+var icList = document.getElementById("ic-list");
+var icMsg = document.getElementById("ic-msg");
+var icGate = document.getElementById("ic-gate");
+var icAll = document.getElementById("ic-all");
+
+function icSettings() {
+  return {
+    quality: parseInt(document.getElementById("ic-quality").value, 10) / 100,
+    maxDim: parseInt(document.getElementById("ic-maxdim").value, 10)
+  };
+}
+function icRender() {
+  icList.innerHTML = "";
+  icResults.forEach(function (r) {
+    var pct = r.origSize > 0 ? Math.round((1 - r.blob.size / r.origSize) * 100) : 0;
+    var item = document.createElement("div");
+    item.className = "result-item";
+    var img = document.createElement("img");
+    img.src = r.url; img.alt = "Compressed preview";
+    var meta = document.createElement("div");
+    meta.className = "meta";
+    meta.innerHTML = "<div class='fname'></div><div class='muted'></div>";
+    meta.querySelector(".fname").textContent = r.outName;
+    meta.querySelector(".muted").textContent =
+      formatBytes(r.origSize) + " \u2192 " + formatBytes(r.blob.size) +
+      " \u00b7 " + r.width + "\u00d7" + r.height + " px";
+    var save = document.createElement("span");
+    save.className = "save";
+    save.textContent = pct > 0 ? ("\u2212" + pct + "%") : "same size";
+    var a = document.createElement("a");
+    a.className = "btn btn-small";
+    a.textContent = "Download";
+    a.href = r.url;
+    a.setAttribute("download", r.outName);
+    item.appendChild(img); item.appendChild(meta); item.appendChild(save); item.appendChild(a);
+    icList.appendChild(item);
+  });
+  icAll.hidden = !(IS_PRO && icResults.length > 1);
+}
+function icProcess() {
+  if (!icFiles.length) return;
+  var s = icSettings();
+  var toProcess = IS_PRO ? icFiles : icFiles.slice(0, 1);
+  icGate.hidden = IS_PRO || icFiles.length <= 1;
+  if (!IS_PRO && icFiles.length > 1) {
+    document.getElementById("ic-gate-text").textContent =
+      "You added " + icFiles.length + " images — free mode compresses the first one.";
+  }
+  icMsg.textContent = "Compressing\u2026";
+  var jobs = toProcess.map(function (f) {
+    return compressImage(f, s.quality, s.maxDim).then(function (r) {
+      r.origSize = f.size;
+      r.outName = f.name.replace(/\.[^.]+$/, "") + "-compressed" + (r.type === "image/png" ? ".png" : ".jpg");
+      return r;
+    }).catch(function () { return null; });
+  });
+  Promise.all(jobs).then(function (results) {
+    icResults = results.filter(function (r) { return r !== null; });
+    var failed = results.length - icResults.length;
+    icMsg.textContent = icResults.length
+      ? "Done — " + icResults.length + " image(s) compressed." + (failed ? " " + failed + " file(s) could not be read (unsupported format)." : "")
+      : "None of those files could be read as images.";
+    icRender();
+  });
+}
+function icAddFiles(fileList) {
+  var imgs = Array.prototype.filter.call(fileList, function (f) { return f.type.indexOf("image/") === 0; });
+  if (!imgs.length) { icMsg.textContent = "Those files are not images."; return; }
+  icFiles = imgs;
+  icProcess();
+}
+icDrop.addEventListener("click", function () { icFileInput.click(); });
+icDrop.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); icFileInput.click(); } });
+icFileInput.addEventListener("change", function () { icAddFiles(icFileInput.files); icFileInput.value = ""; });
+["dragenter", "dragover"].forEach(function (ev) {
+  icDrop.addEventListener(ev, function (e) { e.preventDefault(); icDrop.classList.add("drag"); });
+});
+["dragleave", "drop"].forEach(function (ev) {
+  icDrop.addEventListener(ev, function (e) { e.preventDefault(); icDrop.classList.remove("drag"); });
+});
+icDrop.addEventListener("drop", function (e) { icAddFiles(e.dataTransfer.files); });
+document.getElementById("ic-quality").addEventListener("input", function () {
+  document.getElementById("ic-quality-val").textContent = this.value;
+});
+document.getElementById("ic-quality").addEventListener("change", icProcess);
+document.getElementById("ic-maxdim").addEventListener("change", icProcess);
+icAll.addEventListener("click", function () {
+  icResults.forEach(function (r, i) {
+    setTimeout(function () {
+      var a = document.createElement("a");
+      a.href = r.url;
+      a.setAttribute("download", r.outName);
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }, i * 500);
+  });
+});
+</script>
+</body>
+</html>

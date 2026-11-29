@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base64 Encode & Decode Online — Unicode-Safe, Free</title>
+<meta name="description" content="Encode and decode Base64 online, free and Unicode-safe: emoji, accents and non-Latin scripts round-trip correctly. Live conversion with real error reporting.">
+<link rel="canonical" href="https://zerocost-tools-visionary-volume.vercel.app/base64.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Base64 Encode & Decode Online — Unicode-Safe, Free">
+<meta property="og:description" content="Encode and decode Base64 online, free and Unicode-safe: emoji, accents and non-Latin scripts round-trip correctly. Live conversion with real error reporting.">
+<meta property="og:url" content="https://zerocost-tools-visionary-volume.vercel.app/base64.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Base64 Encode & Decode Online — Unicode-Safe, Free">
+<meta name="twitter:description" content="Encode and decode Base64 online, free and Unicode-safe: emoji, accents and non-Latin scripts round-trip correctly. Live conversion with real error reporting.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234f8cff'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script>
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9116006160856907" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html"><span class="logo-mark">Z</span>ZeroCost&nbsp;<span>Tools</span></a>
+    <nav class="main-nav">
+      <a href="index.html#tools">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="pro-area">
+      <a class="btn btn-pro" data-pro-cta data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Go Pro — no ads + batch tools, $9 one-time</a>
+      <span class="pro-badge" data-pro-badge hidden>&#9733; Pro active</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="ad-slot ad-leaderboard" data-slot="leaderboard"></div>
+<h1>Base64 Encoder / Decoder</h1>
+<p class="lede">Encode text to Base64 or decode it back — with proper Unicode handling, so 'héllo 👋' survives the round trip instead of turning into question marks.</p>
+<section class="tool-card">
+    <div class="tabs">
+      <button type="button" id="b64-tab-encode" class="active">Encode</button>
+      <button type="button" id="b64-tab-decode">Decode</button>
+    </div>
+    <label for="b64-in" id="b64-in-label">Plain text to encode</label>
+    <textarea id="b64-in" class="mono" rows="7" placeholder="Type or paste here — conversion is live.">Hello, world!</textarea>
+    <label for="b64-out" id="b64-out-label">Base64 result</label>
+    <textarea id="b64-out" class="mono" rows="7" readonly></textarea>
+    <div class="btn-row">
+      <button type="button" class="btn" id="b64-copy">Copy result</button>
+      <button type="button" class="btn btn-ghost" id="b64-swap">Swap (result &rarr; input)</button>
+      <button type="button" class="btn btn-ghost" id="b64-clear">Clear</button>
+      <span class="msg" id="b64-msg"></span>
+    </div>
+  </section>
+<div class="ad-slot ad-incontent" data-slot="incontent"></div>
+<section class="content-section">
+    <h2>How to use</h2>
+    <ol>
+      <li>Choose <strong>Encode</strong> or <strong>Decode</strong> with the tabs.</li>
+      <li>Type or paste into the top box — the result appears live in the lower box.</li>
+      <li>Use <strong>Swap</strong> to feed the result back as input and flip direction (handy for double-checking a round trip).</li>
+      <li>Copy the result with one click. Invalid Base64 gets a plain-English error, not a blank box.</li>
+    </ol>
+  </section>
+<section class="content-section">
+    <h2>FAQ</h2>
+    <details><summary>Why does Unicode matter?</summary><p>Plain btoa() fails on any character outside Latin-1. This tool encodes the UTF-8 bytes of your text, so accents, CJK characters and emoji all encode and decode correctly.</p></details>
+    <details><summary>Is Base64 encryption?</summary><p>No. Base64 is a transport encoding — anyone can decode it instantly (this page just did). Never use it to hide passwords or secrets.</p></details>
+    <details><summary>Why did my string fail to decode?</summary><p>Common causes: missing '=' padding, line-wrap characters from an email (spaces are stripped here automatically), or a URL-safe variant using '-' and '_' instead of '+' and '/'.</p></details>
+    <details><summary>Why is the output longer than the input?</summary><p>Encoding stores 3 bytes as 4 characters, so output runs about a third longer.</p></details>
+    <details><summary>Does decoding ever fail?</summary><p>Yes, if the input is not valid Base64 — a typo, a missing character, or text that was never encoded will not decode cleanly.</p></details>
+</section>
+<section class="content-section">
+    <h2>Good uses</h2>
+    <ul>
+      <li><strong>Embedding small assets:</strong> put a tiny image or snippet directly into HTML or CSS without a separate file.</li>
+      <li><strong>Moving binary through text-only systems:</strong> APIs, configs, and messages that only accept text.</li>
+      <li><strong>Reading encoded strings:</strong> decode a token or blob to see what it actually contains.</li>
+    </ul>
+  </section>
+<section class="content-section">
+    <h2>Related tools</h2>
+    <div class="related">
+      <a href="json-formatter.html">JSON Formatter</a>
+      <a href="password-generator.html">Password Generator</a>
+      <a href="case-converter.html">Case Converter</a>
+    </div>
+  </section>
+<div class="ad-slot ad-bottom" data-slot="bottom"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h4>Tools</h4>
+        <ul>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="qr-generator.html">QR Code Generator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="json-formatter.html">JSON Formatter</a></li>
+        <li><a href="case-converter.html">Case Converter</a></li>
+        <li><a href="base64.html">Base64 Encoder / Decoder</a></li>
+        <li><a href="unit-converter.html">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="guides.html">Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Tools run 100% in your browser — nothing is uploaded.</p>
+    <p class="foot-copy">&copy; 2026 ZeroCost Tools. Free online tools. No sign-up, no tracking of your content.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+function b64EncodeUnicode(str) {
+  var bytes = new TextEncoder().encode(str);
+  var bin = "";
+  var CHUNK = 0x8000;
+  for (var i = 0; i < bytes.length; i += CHUNK) {
+    bin += String.fromCharCode.apply(null, Array.from(bytes.subarray(i, i + CHUNK)));
+  }
+  return btoa(bin);
+}
+function b64DecodeUnicode(b64) {
+  var clean = b64.replace(/\s/g, "");
+  var bin = atob(clean);
+  var bytes = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+}
+var b64Mode = "encode";
+function b64Update() {
+  var input = document.getElementById("b64-in").value;
+  var out = document.getElementById("b64-out");
+  var msg = document.getElementById("b64-msg");
+  if (!input) { out.value = ""; msg.textContent = ""; return; }
+  try {
+    out.value = b64Mode === "encode" ? b64EncodeUnicode(input) : b64DecodeUnicode(input);
+    msg.textContent = "";
+  } catch (e) {
+    out.value = "";
+    msg.textContent = b64Mode === "decode"
+      ? "That is not valid Base64 (or the bytes are not valid UTF-8 text). Check for missing padding or stray characters."
+      : "Encoding failed: " + e.message;
+    msg.className = "msg err";
+  }
+}
+function b64SetMode(mode) {
+  b64Mode = mode;
+  document.getElementById("b64-tab-encode").classList.toggle("active", mode === "encode");
+  document.getElementById("b64-tab-decode").classList.toggle("active", mode === "decode");
+  document.getElementById("b64-in-label").textContent = mode === "encode" ? "Plain text to encode" : "Base64 to decode";
+  document.getElementById("b64-out-label").textContent = mode === "encode" ? "Base64 result" : "Decoded text";
+  b64Update();
+}
+document.getElementById("b64-tab-encode").addEventListener("click", function () { b64SetMode("encode"); });
+document.getElementById("b64-tab-decode").addEventListener("click", function () { b64SetMode("decode"); });
+document.getElementById("b64-in").addEventListener("input", b64Update);
+document.getElementById("b64-copy").addEventListener("click", function () {
+  var v = document.getElementById("b64-out").value;
+  if (v) ZCT.copyText(v, this);
+});
+document.getElementById("b64-swap").addEventListener("click", function () {
+  var v = document.getElementById("b64-out").value;
+  if (!v) return;
+  document.getElementById("b64-in").value = v;
+  b64SetMode(b64Mode === "encode" ? "decode" : "encode");
+});
+document.getElementById("b64-clear").addEventListener("click", function () {
+  document.getElementById("b64-in").value = "";
+  b64Update();
+});
+b64Update();
+</script>
+</body>
+</html>

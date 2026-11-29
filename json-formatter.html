@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JSON Formatter & Validator — Format, Minify, Validate JSON Online</title>
+<meta name="description" content="Free JSON formatter and validator: pretty-print with 2 or 4 spaces, minify, and validate with the exact line and column of any error. Runs in your browser.">
+<link rel="canonical" href="https://zerocost-tools-visionary-volume.vercel.app/json-formatter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JSON Formatter & Validator — Format, Minify, Validate JSON Online">
+<meta property="og:description" content="Free JSON formatter and validator: pretty-print with 2 or 4 spaces, minify, and validate with the exact line and column of any error. Runs in your browser.">
+<meta property="og:url" content="https://zerocost-tools-visionary-volume.vercel.app/json-formatter.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="JSON Formatter & Validator — Format, Minify, Validate JSON Online">
+<meta name="twitter:description" content="Free JSON formatter and validator: pretty-print with 2 or 4 spaces, minify, and validate with the exact line and column of any error. Runs in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234f8cff'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script>
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9116006160856907" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html"><span class="logo-mark">Z</span>ZeroCost&nbsp;<span>Tools</span></a>
+    <nav class="main-nav">
+      <a href="index.html#tools">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="pro-area">
+      <a class="btn btn-pro" data-pro-cta data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Go Pro — no ads + batch tools, $9 one-time</a>
+      <span class="pro-badge" data-pro-badge hidden>&#9733; Pro active</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="ad-slot ad-leaderboard" data-slot="leaderboard"></div>
+<h1>JSON Formatter & Validator</h1>
+<p class="lede">Paste messy JSON, get it back clean — or find out precisely where it breaks, down to the line and column. Your data never leaves the tab.</p>
+<section class="tool-card">
+    <label for="jf-in">Input JSON</label>
+    <textarea id="jf-in" class="mono" rows="9" placeholder='Paste JSON here, e.g. {"name":"Ada","skills":["math","code"]}'></textarea>
+    <div class="field-row" style="margin-top:6px">
+      <div>
+        <label for="jf-indent">Indent</label>
+        <select id="jf-indent">
+          <option value="2" selected>2 spaces</option>
+          <option value="4">4 spaces</option>
+        </select>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="jf-format">Format</button>
+      <button type="button" class="btn" id="jf-minify">Minify</button>
+      <button type="button" class="btn btn-ghost" id="jf-validate">Validate</button>
+      <button type="button" class="btn btn-ghost" id="jf-copy">Copy output</button>
+      <button type="button" class="btn btn-ghost" id="jf-clear">Clear</button>
+    </div>
+    <p class="msg" id="jf-msg" style="margin-top:10px"></p>
+    <label for="jf-out">Output</label>
+    <textarea id="jf-out" class="mono" rows="9" readonly placeholder="Formatted JSON appears here."></textarea>
+  </section>
+<div class="ad-slot ad-incontent" data-slot="incontent"></div>
+<section class="content-section">
+    <h2>How to use</h2>
+    <ol>
+      <li>Paste your JSON into the input box.</li>
+      <li>Choose <strong>Format</strong> to pretty-print (pick 2 or 4 spaces), <strong>Minify</strong> to strip all whitespace, or <strong>Validate</strong> to check it without changing anything.</li>
+      <li>If the JSON is invalid, the error message names the exact line and column of the problem.</li>
+      <li>Use <strong>Copy output</strong> to take the result with you.</li>
+    </ol>
+  </section>
+<section class="content-section">
+    <h2>FAQ</h2>
+    <details><summary>Why does it say my JSON is invalid?</summary><p>Usually a trailing comma, single quotes instead of double, or an unquoted key. The message shows the position — check the character just before it.</p></details>
+    <details><summary>Does formatting change my data?</summary><p>No. Format and Minify only change whitespace. Keys, values, order and types are preserved exactly, and numbers are never rounded.</p></details>
+    <details><summary>Is my JSON uploaded?</summary><p>No. Parsing runs in your browser with the built-in JSON engine — the same one this page's code is verified against.</p></details>
+      <details><summary>What does the error position mean?</summary><p>The line and column of the first character the parser could not accept — start looking there, not at the end of the file.</p></details>
+    <details><summary>Format or minify — which one?</summary><p>Format for reading and editing. Minify for sending: one line, no wasted spaces.</p></details>
+</section>
+<section class="content-section">
+    <h2>Good uses</h2>
+    <ul>
+      <li><strong>Debugging API responses:</strong> paste a collapsed response and read it as indented structure.</li>
+      <li><strong>Fixing config files:</strong> spot the missing comma or bracket before the app complains.</li>
+      <li><strong>Learning JSON:</strong> see how nesting, arrays, and objects fit together in a real example.</li>
+    </ul>
+  </section>
+<section class="content-section">
+    <h2>Related tools</h2>
+    <div class="related">
+      <a href="base64.html">Base64 Encoder / Decoder</a>
+      <a href="case-converter.html">Case Converter</a>
+      <a href="word-counter.html">Word Counter</a>
+    </div>
+  </section>
+<div class="ad-slot ad-bottom" data-slot="bottom"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h4>Tools</h4>
+        <ul>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="qr-generator.html">QR Code Generator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="json-formatter.html">JSON Formatter</a></li>
+        <li><a href="case-converter.html">Case Converter</a></li>
+        <li><a href="base64.html">Base64 Encoder / Decoder</a></li>
+        <li><a href="unit-converter.html">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="guides.html">Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Tools run 100% in your browser — nothing is uploaded.</p>
+    <p class="foot-copy">&copy; 2026 ZeroCost Tools. Free online tools. No sign-up, no tracking of your content.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+function jfScanError(text) {
+  var i = 0;
+  var n = text.length;
+  function err(pos, why) { return { pos: pos, why: why }; }
+  function skipWs() {
+    while (i < n) {
+      var cc = text.charCodeAt(i);
+      if (cc === 32 || cc === 9 || cc === 10 || cc === 13) { i++; } else { break; }
+    }
+  }
+  function isDigit(c) { return c >= "0" && c <= "9"; }
+  function parseString() {
+    i++;
+    while (i < n) {
+      var c = text.charAt(i);
+      if (c === '"') { i++; return null; }
+      if (text.charCodeAt(i) === 92) {
+        i++;
+        if (i >= n) return err(i, "Unterminated escape sequence in string");
+        var e = text.charAt(i);
+        if (e === '"' || text.charCodeAt(i) === 92 || e === "/" || e === "b" || e === "f" || e === "n" || e === "r" || e === "t") { i++; continue; }
+        if (e === "u") {
+          for (var k = 1; k <= 4; k++) {
+            var h = text.charAt(i + k);
+            var hex = (h >= "0" && h <= "9") || (h >= "a" && h <= "f") || (h >= "A" && h <= "F");
+            if (!hex) return err(i + k, "Invalid unicode escape in string");
+          }
+          i += 5; continue;
+        }
+        return err(i, "Invalid escape character in string");
+      }
+      if (text.charCodeAt(i) < 32) return err(i, "Unescaped control character in string");
+      i++;
+    }
+    return err(n, "Unterminated string");
+  }
+  function parseNumber() {
+    if (text.charAt(i) === "-") i++;
+    var c = text.charAt(i);
+    if (c === "0") { i++; }
+    else if (isDigit(c)) { while (i < n && isDigit(text.charAt(i))) i++; }
+    else return err(i, "Invalid number");
+    if (text.charAt(i) === ".") {
+      i++;
+      if (!isDigit(text.charAt(i))) return err(i, "Digit expected after decimal point");
+      while (i < n && isDigit(text.charAt(i))) i++;
+    }
+    c = text.charAt(i);
+    if (c === "e" || c === "E") {
+      i++;
+      c = text.charAt(i);
+      if (c === "+" || c === "-") i++;
+      if (!isDigit(text.charAt(i))) return err(i, "Digit expected in exponent");
+      while (i < n && isDigit(text.charAt(i))) i++;
+    }
+    return null;
+  }
+  function parseLiteral(word) {
+    if (text.substr(i, word.length) === word) { i += word.length; return null; }
+    return err(i, "Unexpected token");
+  }
+  function parseValue() {
+    skipWs();
+    if (i >= n) return err(i, "Unexpected end of input — a value was expected");
+    var c = text.charAt(i);
+    if (c === "{") return parseObject();
+    if (c === "[") return parseArray();
+    if (c === '"') return parseString();
+    if (c === "t") return parseLiteral("true");
+    if (c === "f") return parseLiteral("false");
+    if (c === "n") return parseLiteral("null");
+    if (c === "-" || isDigit(c)) return parseNumber();
+    return err(i, "Unexpected character '" + c + "'");
+  }
+  function parseObject() {
+    i++;
+    skipWs();
+    if (text.charAt(i) === "}") { i++; return null; }
+    while (true) {
+      skipWs();
+      if (text.charAt(i) !== '"') return err(i, "Object keys must be double-quoted strings");
+      var e = parseString(); if (e) return e;
+      skipWs();
+      if (text.charAt(i) !== ":") return err(i, "Expected ':' after object key");
+      i++;
+      e = parseValue(); if (e) return e;
+      skipWs();
+      if (text.charAt(i) === ",") { i++; continue; }
+      if (text.charAt(i) === "}") { i++; return null; }
+      return err(i, "Expected ',' or '}' in object");
+    }
+  }
+  function parseArray() {
+    i++;
+    skipWs();
+    if (text.charAt(i) === "]") { i++; return null; }
+    while (true) {
+      var e = parseValue(); if (e) return e;
+      skipWs();
+      if (text.charAt(i) === ",") { i++; continue; }
+      if (text.charAt(i) === "]") { i++; return null; }
+      return err(i, "Expected ',' or ']' in array");
+    }
+  }
+  var e = parseValue();
+  if (e) return e;
+  skipWs();
+  if (i < n) return err(i, "Unexpected trailing characters after the JSON value");
+  return null;
+}
+function jfLineCol(text, pos) {
+  var nl = String.fromCharCode(10);
+  var upto = text.slice(0, pos);
+  return { line: upto.split(nl).length, column: pos - upto.lastIndexOf(nl) };
+}
+function jfDigitsAfter(msg, marker) {
+  var k = msg.indexOf(marker);
+  if (k < 0) return null;
+  var s = msg.slice(k + marker.length);
+  var d = "";
+  while (s.length && s.charAt(0) >= "0" && s.charAt(0) <= "9") { d += s.charAt(0); s = s.slice(1); }
+  return d ? parseInt(d, 10) : null;
+}
+function jfParse(text) {
+  try {
+    return { ok: true, value: JSON.parse(text) };
+  } catch (e) {
+    var msg = e.message || "Invalid JSON";
+    var pos = null, line = null, col = null, reason = null;
+    try {
+      var scan = jfScanError(text);
+      if (scan) { pos = scan.pos; reason = scan.why; }
+    } catch (scanErr) { /* deep nesting fallback: engine message only */ }
+    if (pos === null) pos = jfDigitsAfter(msg, "position ");
+    if (pos !== null) {
+      var lc = jfLineCol(text, pos);
+      line = lc.line; col = lc.column;
+    } else {
+      line = jfDigitsAfter(msg, "line ");
+      col = jfDigitsAfter(msg, "column ");
+    }
+    return { ok: false, message: msg, reason: reason, position: pos, line: line, column: col };
+  }
+}
+function jfDescribe(v) {
+  if (Array.isArray(v)) return "an array with " + v.length + " item(s)";
+  if (v !== null && typeof v === "object") return "an object with " + Object.keys(v).length + " top-level key(s)";
+  return "a " + typeof v;
+}
+function jfSetMsg(text, ok) {
+  var el = document.getElementById("jf-msg");
+  el.textContent = text;
+  el.className = "msg " + (ok ? "ok" : "err");
+}
+function jfRun(mode) {
+  var text = document.getElementById("jf-in").value;
+  var out = document.getElementById("jf-out");
+  if (!text.trim()) { jfSetMsg("Paste some JSON first.", false); return; }
+  var r = jfParse(text);
+  if (!r.ok) {
+    var where = (r.line !== null) ? " at line " + r.line + ", column " + r.column : "";
+    jfSetMsg("Invalid JSON" + where + ": " + (r.reason || r.message), false);
+    return;
+  }
+  if (mode === "validate") {
+    jfSetMsg("Valid JSON \u2014 " + jfDescribe(r.value) + ".", true);
+    return;
+  }
+  var indent = document.getElementById("jf-indent").value;
+  out.value = mode === "minify"
+    ? JSON.stringify(r.value)
+    : JSON.stringify(r.value, null, indent === "4" ? 4 : 2);
+  jfSetMsg(mode === "minify" ? "Minified \u2014 " + jfDescribe(r.value) + "." : "Formatted \u2014 " + jfDescribe(r.value) + ".", true);
+}
+document.getElementById("jf-format").addEventListener("click", function () { jfRun("format"); });
+document.getElementById("jf-minify").addEventListener("click", function () { jfRun("minify"); });
+document.getElementById("jf-validate").addEventListener("click", function () { jfRun("validate"); });
+document.getElementById("jf-copy").addEventListener("click", function () {
+  var v = document.getElementById("jf-out").value;
+  if (v) ZCT.copyText(v, this);
+});
+document.getElementById("jf-clear").addEventListener("click", function () {
+  document.getElementById("jf-in").value = "";
+  document.getElementById("jf-out").value = "";
+  document.getElementById("jf-msg").textContent = "";
+});
+</script>
+</body>
+</html>

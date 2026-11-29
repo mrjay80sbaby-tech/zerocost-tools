@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Code Generator — Create & Download QR Codes Free</title>
+<meta name="description" content="Free QR code generator: turn any URL or text into a QR code, pick a size up to 1024px, and download a print-ready PNG. No sign-up, no watermark.">
+<link rel="canonical" href="https://zerocost-tools-visionary-volume.vercel.app/qr-generator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="QR Code Generator — Create & Download QR Codes Free">
+<meta property="og:description" content="Free QR code generator: turn any URL or text into a QR code, pick a size up to 1024px, and download a print-ready PNG. No sign-up, no watermark.">
+<meta property="og:url" content="https://zerocost-tools-visionary-volume.vercel.app/qr-generator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="QR Code Generator — Create & Download QR Codes Free">
+<meta name="twitter:description" content="Free QR code generator: turn any URL or text into a QR code, pick a size up to 1024px, and download a print-ready PNG. No sign-up, no watermark.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234f8cff'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9116006160856907" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html"><span class="logo-mark">Z</span>ZeroCost&nbsp;<span>Tools</span></a>
+    <nav class="main-nav">
+      <a href="index.html#tools">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="pro-area">
+      <a class="btn btn-pro" data-pro-cta data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Go Pro — no ads + batch tools, $9 one-time</a>
+      <span class="pro-badge" data-pro-badge hidden>&#9733; Pro active</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="ad-slot ad-leaderboard" data-slot="leaderboard"></div>
+<h1>QR Code Generator</h1>
+<p class="lede">Turn a link, Wi-Fi password, menu URL or any text into a clean QR code and download it as a PNG — no watermark, no expiry, generated on your device.</p>
+<section class="tool-card">
+    <label for="qr-text">Text or URL</label>
+    <input type="text" id="qr-text" placeholder="https://example.com or any text" value="https://zerocost-tools-visionary-volume.vercel.app/">
+    <div class="field-row">
+      <div>
+        <label for="qr-size">Image size</label>
+        <select id="qr-size">
+          <option value="256">256 &times; 256 px</option>
+          <option value="512" selected>512 &times; 512 px</option>
+          <option value="1024">1024 &times; 1024 px</option>
+        </select>
+      </div>
+      <div>
+        <label for="qr-level">Error correction</label>
+        <select id="qr-level">
+          <option value="L">L — smallest code</option>
+          <option value="M" selected>M — balanced</option>
+          <option value="Q">Q — more robust</option>
+          <option value="H">H — most robust</option>
+        </select>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="qr-gen">Generate QR code</button>
+      <span class="msg" id="qr-msg"></span>
+    </div>
+    <div class="qr-stage">
+      <div class="qr-frame"><canvas id="qr-canvas" width="512" height="512"></canvas></div>
+      <a class="btn" id="qr-download" download="qrcode.png" href="#">Download PNG</a>
+    </div>
+  </section>
+<div class="ad-slot ad-incontent" data-slot="incontent"></div>
+<section class="content-section">
+    <h2>How to use</h2>
+    <ol>
+      <li>Type or paste the text or URL the code should open.</li>
+      <li>Pick an image size (512 px suits most screens; 1024 px for print) and an error-correction level.</li>
+      <li>Press <strong>Generate QR code</strong> — the code renders instantly on the page.</li>
+      <li>Press <strong>Download PNG</strong> to save it, then test it with your phone camera before printing.</li>
+    </ol>
+  </section>
+<section class="content-section">
+    <h2>FAQ</h2>
+    <details><summary>Do these QR codes expire?</summary><p>No. The code encodes your text directly — there is no redirect service in between, so it works forever as long as the destination does.</p></details>
+    <details><summary>What does error correction do?</summary><p>Higher levels (Q, H) let the code survive damage, logos or dirt covering up to 30% of it, at the cost of a denser pattern. M is the right default for screens.</p></details>
+    <details><summary>Why did generation fail?</summary><p>QR codes have a capacity limit (roughly 4,000 characters at level L, fewer at higher levels). Shorten the content or lower the error-correction level.</p></details>
+    <details><summary>What size should I download?</summary><p>512 px works on screen and in most documents. Use 1024 px for print, so edges stay sharp.</p></details>
+</section>
+<section class="content-section">
+    <h2>Good uses</h2>
+    <ul>
+      <li><strong>Print on real things:</strong> menus, posters, business cards, handouts — a code people can scan from paper.</li>
+      <li><strong>Link without typing:</strong> a long URL becomes one scan instead of a string of characters to copy by hand.</li>
+      <li><strong>Tougher codes for rough use:</strong> higher error correction (Q or H) keeps a code readable when it is small, printed, or slightly damaged.</li>
+    </ul>
+  </section>
+<section class="content-section">
+    <h2>Related guide</h2>
+    <p><a href="guide-qr-codes.html">QR codes that actually scan</a> — size, error correction, and content length, and the test to run before you print.</p>
+  </section>
+<section class="content-section">
+    <h2>Related tools</h2>
+    <div class="related">
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="base64.html">Base64 Encoder / Decoder</a>
+      <a href="word-counter.html">Word Counter</a>
+    </div>
+  </section>
+<div class="ad-slot ad-bottom" data-slot="bottom"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h4>Tools</h4>
+        <ul>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="qr-generator.html">QR Code Generator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="json-formatter.html">JSON Formatter</a></li>
+        <li><a href="case-converter.html">Case Converter</a></li>
+        <li><a href="base64.html">Base64 Encoder / Decoder</a></li>
+        <li><a href="unit-converter.html">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="guides.html">Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Tools run 100% in your browser — nothing is uploaded.</p>
+    <p class="foot-copy">&copy; 2026 ZeroCost Tools. Free online tools. No sign-up, no tracking of your content.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+function drawQR(text, level, size) {
+  var qr = qrcode(0, level);
+  qr.addData(text);
+  qr.make();
+  var count = qr.getModuleCount();
+  var margin = 2;
+  var total = count + margin * 2;
+  var cell = size / total;
+  var canvas = document.getElementById("qr-canvas");
+  canvas.width = size;
+  canvas.height = size;
+  var ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = "#000000";
+  for (var r = 0; r < count; r++) {
+    for (var c = 0; c < count; c++) {
+      if (qr.isDark(r, c)) {
+        var x = Math.round((c + margin) * cell);
+        var y = Math.round((r + margin) * cell);
+        var w = Math.ceil(cell);
+        ctx.fillRect(x, y, w, w);
+      }
+    }
+  }
+  return canvas;
+}
+function qrGenerate() {
+  var text = document.getElementById("qr-text").value;
+  var msg = document.getElementById("qr-msg");
+  var size = parseInt(document.getElementById("qr-size").value, 10);
+  var level = document.getElementById("qr-level").value;
+  if (!text) {
+    msg.textContent = "Enter some text or a URL first.";
+    msg.className = "msg err";
+    return;
+  }
+  try {
+    var canvas = drawQR(text, level, size);
+    var link = document.getElementById("qr-download");
+    link.href = canvas.toDataURL("image/png");
+    link.removeAttribute("disabled");
+    msg.textContent = "QR code ready — download it or right-click the image to copy.";
+    msg.className = "msg ok";
+  } catch (e) {
+    msg.textContent = "That content is too long for a QR code at this error-correction level. Shorten it or choose level L.";
+    msg.className = "msg err";
+  }
+}
+document.getElementById("qr-gen").addEventListener("click", qrGenerate);
+document.getElementById("qr-text").addEventListener("keydown", function (e) { if (e.key === "Enter") qrGenerate(); });
+document.getElementById("qr-size").addEventListener("change", qrGenerate);
+document.getElementById("qr-level").addEventListener("change", qrGenerate);
+qrGenerate();
+</script>
+</body>
+</html>

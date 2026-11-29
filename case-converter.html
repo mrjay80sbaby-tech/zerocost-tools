@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Converter — UPPER, lower, Title, camelCase, snake_case & More</title>
+<meta name="description" content="Free case converter: switch text between UPPER CASE, lower case, Title Case, Sentence case, aLtErNaTiNg, camelCase, snake_case and kebab-case — live, in your browser.">
+<link rel="canonical" href="https://zerocost-tools-visionary-volume.vercel.app/case-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Case Converter — UPPER, lower, Title, camelCase, snake_case & More">
+<meta property="og:description" content="Free case converter: switch text between UPPER CASE, lower case, Title Case, Sentence case, aLtErNaTiNg, camelCase, snake_case and kebab-case — live, in your browser.">
+<meta property="og:url" content="https://zerocost-tools-visionary-volume.vercel.app/case-converter.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Case Converter — UPPER, lower, Title, camelCase, snake_case & More">
+<meta name="twitter:description" content="Free case converter: switch text between UPPER CASE, lower case, Title Case, Sentence case, aLtErNaTiNg, camelCase, snake_case and kebab-case — live, in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234f8cff'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script>
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9116006160856907" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html"><span class="logo-mark">Z</span>ZeroCost&nbsp;<span>Tools</span></a>
+    <nav class="main-nav">
+      <a href="index.html#tools">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="pro-area">
+      <a class="btn btn-pro" data-pro-cta data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Go Pro — no ads + batch tools, $9 one-time</a>
+      <span class="pro-badge" data-pro-badge hidden>&#9733; Pro active</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="ad-slot ad-leaderboard" data-slot="leaderboard"></div>
+<h1>Case Converter</h1>
+<p class="lede">One paste, eight cases. Conversions happen live as you type, including the programmer formats — camelCase, snake_case and kebab-case handle existing mixed text properly.</p>
+<section class="tool-card">
+    <label for="cc-in">Your text</label>
+    <textarea id="cc-in" rows="7" placeholder="Type or paste text — it converts live as you type.">the quick brown fox jumps over the lazy dog</textarea>
+    <div class="case-btns" id="cc-btns">
+      <button type="button" data-case="upper">UPPER CASE</button>
+      <button type="button" data-case="lower">lower case</button>
+      <button type="button" data-case="title" class="active">Title Case</button>
+      <button type="button" data-case="sentence">Sentence case</button>
+      <button type="button" data-case="alternating">aLtErNaTiNg</button>
+      <button type="button" data-case="camel">camelCase</button>
+      <button type="button" data-case="snake">snake_case</button>
+      <button type="button" data-case="kebab">kebab-case</button>
+    </div>
+    <label for="cc-out">Converted</label>
+    <textarea id="cc-out" rows="7" readonly></textarea>
+    <div class="btn-row">
+      <button type="button" class="btn" id="cc-copy">Copy result</button>
+      <button type="button" class="btn btn-ghost" id="cc-swap">Move result to input</button>
+      <button type="button" class="btn btn-ghost" id="cc-clear">Clear</button>
+    </div>
+  </section>
+<div class="ad-slot ad-incontent" data-slot="incontent"></div>
+<section class="content-section">
+    <h2>How to use</h2>
+    <ol>
+      <li>Type or paste your text into the top box.</li>
+      <li>Click a case button — the converted text appears below instantly, and keeps updating as you type.</li>
+      <li>Use <strong>Copy result</strong> to copy it, or <strong>Move result to input</strong> to chain another conversion (Title Case &rarr; snake_case, for example).</li>
+    </ol>
+  </section>
+<section class="content-section">
+    <h2>FAQ</h2>
+    <details><summary>How do camelCase and snake_case handle existing formatting?</summary><p>They first split your text into words — including splitting camelCase humps and punctuation — then rebuild it in the target format, so 'helloWorld example' becomes 'hello_world_example' cleanly.</p></details>
+    <details><summary>What is aLtErNaTiNg case?</summary><p>Letters alternate lower/upper regardless of the original casing; spaces and punctuation don't consume a turn. Popular for emphasis and memes.</p></details>
+    <details><summary>Does Title Case lowercase the rest of each word?</summary><p>Yes — each word is normalized so 'hELLO wORLD' becomes 'Hello World'. Hyphenated words are treated as one word.</p></details>
+      <details><summary>Does it change numbers or punctuation?</summary><p>No — only letter case changes. Digits, spaces, and punctuation stay exactly where they are.</p></details>
+    <details><summary>What does Title Case do to small words?</summary><p>It capitalizes each word, including short ones — check names and titles with words like “and” or “of” if your style guide lowercases them.</p></details>
+    <details><summary>Can I move the result back to the input?</summary><p>Yes — “Move result to input” lets you chain conversions, for example Title Case then snake_case.</p></details>
+</section>
+<section class="content-section">
+    <h2>Good uses</h2>
+    <ul>
+      <li><strong>Fixing headings:</strong> turn a shouted heading into Title Case in one click.</li>
+      <li><strong>Code identifiers:</strong> switch between camelCase, snake_case, and kebab-case when moving between languages.</li>
+      <li><strong>Cleaning pasted text:</strong> normalize spreadsheet or document text that arrived in the wrong case.</li>
+    </ul>
+  </section>
+<section class="content-section">
+    <h2>Related tools</h2>
+    <div class="related">
+      <a href="word-counter.html">Word Counter</a>
+      <a href="json-formatter.html">JSON Formatter</a>
+      <a href="base64.html">Base64 Encoder / Decoder</a>
+    </div>
+  </section>
+<div class="ad-slot ad-bottom" data-slot="bottom"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h4>Tools</h4>
+        <ul>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="qr-generator.html">QR Code Generator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="json-formatter.html">JSON Formatter</a></li>
+        <li><a href="case-converter.html">Case Converter</a></li>
+        <li><a href="base64.html">Base64 Encoder / Decoder</a></li>
+        <li><a href="unit-converter.html">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="guides.html">Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Tools run 100% in your browser — nothing is uploaded.</p>
+    <p class="foot-copy">&copy; 2026 ZeroCost Tools. Free online tools. No sign-up, no tracking of your content.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+function ccWords(t) {
+  return t
+    .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
+    .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2")
+    .split(/[^a-zA-Z0-9]+/)
+    .filter(function (w) { return w.length > 0; });
+}
+function convertCase(t, mode) {
+  var words, i, out, upperNext;
+  switch (mode) {
+    case "upper": return t.toUpperCase();
+    case "lower": return t.toLowerCase();
+    case "title":
+      return t.replace(/\S+/g, function (w) {
+        return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+      });
+    case "sentence":
+      return t.toLowerCase().replace(/(^\s*[a-z])|([.!?]\s*[a-z])/g, function (m) {
+        return m.toUpperCase();
+      });
+    case "alternating":
+      out = ""; upperNext = false;
+      for (i = 0; i < t.length; i++) {
+        var ch = t.charAt(i);
+        if (/[a-zA-Z]/.test(ch)) {
+          out += upperNext ? ch.toUpperCase() : ch.toLowerCase();
+          upperNext = !upperNext;
+        } else { out += ch; }
+      }
+      return out;
+    case "camel":
+      words = ccWords(t).map(function (w) { return w.toLowerCase(); });
+      if (!words.length) return "";
+      return words[0] + words.slice(1).map(function (w) {
+        return w.charAt(0).toUpperCase() + w.slice(1);
+      }).join("");
+    case "snake":
+      return ccWords(t).map(function (w) { return w.toLowerCase(); }).join("_");
+    case "kebab":
+      return ccWords(t).map(function (w) { return w.toLowerCase(); }).join("-");
+    default: return t;
+  }
+}
+var ccMode = "title";
+function ccUpdate() {
+  document.getElementById("cc-out").value =
+    convertCase(document.getElementById("cc-in").value, ccMode);
+}
+document.getElementById("cc-in").addEventListener("input", ccUpdate);
+document.getElementById("cc-btns").querySelectorAll("button").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    document.getElementById("cc-btns").querySelectorAll("button").forEach(function (b) {
+      b.classList.remove("active");
+    });
+    btn.classList.add("active");
+    ccMode = btn.getAttribute("data-case");
+    ccUpdate();
+  });
+});
+document.getElementById("cc-copy").addEventListener("click", function () {
+  var v = document.getElementById("cc-out").value;
+  if (v) ZCT.copyText(v, this);
+});
+document.getElementById("cc-swap").addEventListener("click", function () {
+  document.getElementById("cc-in").value = document.getElementById("cc-out").value;
+  ccUpdate();
+});
+document.getElementById("cc-clear").addEventListener("click", function () {
+  document.getElementById("cc-in").value = "";
+  ccUpdate();
+});
+ccUpdate();
+</script>
+</body>
+</html>

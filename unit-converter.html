@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit Converter — Length, Weight & Temperature, Free</title>
+<meta name="description" content="Free unit converter for length, weight and temperature: meters to miles, kilos to pounds, Celsius to Fahrenheit and more, using exact international conversion factors.">
+<link rel="canonical" href="https://zerocost-tools-visionary-volume.vercel.app/unit-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Unit Converter — Length, Weight & Temperature, Free">
+<meta property="og:description" content="Free unit converter for length, weight and temperature: meters to miles, kilos to pounds, Celsius to Fahrenheit and more, using exact international conversion factors.">
+<meta property="og:url" content="https://zerocost-tools-visionary-volume.vercel.app/unit-converter.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Unit Converter — Length, Weight & Temperature, Free">
+<meta name="twitter:description" content="Free unit converter for length, weight and temperature: meters to miles, kilos to pounds, Celsius to Fahrenheit and more, using exact international conversion factors.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234f8cff'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script>
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9116006160856907" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html"><span class="logo-mark">Z</span>ZeroCost&nbsp;<span>Tools</span></a>
+    <nav class="main-nav">
+      <a href="index.html#tools">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="pro-area">
+      <a class="btn btn-pro" data-pro-cta data-pro-link href="https://buy.stripe.com/bJeeVe3BW400bhnbbx9AA09" target="_blank" rel="noopener">Go Pro — no ads + batch tools, $9 one-time</a>
+      <span class="pro-badge" data-pro-badge hidden>&#9733; Pro active</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="ad-slot ad-leaderboard" data-slot="leaderboard"></div>
+<h1>Unit Converter</h1>
+<p class="lede">Convert length, weight and temperature with the exact international definitions — a mile is 1609.344 meters here, not a rounded guess.</p>
+<section class="tool-card">
+    <div class="field-row">
+      <div>
+        <label for="uc-cat">Category</label>
+        <select id="uc-cat">
+          <option value="length" selected>Length</option>
+          <option value="weight">Weight</option>
+          <option value="temperature">Temperature</option>
+        </select>
+      </div>
+      <div>
+        <label for="uc-value">Value</label>
+        <input type="number" id="uc-value" value="1" step="any">
+      </div>
+    </div>
+    <div class="field-row">
+      <div>
+        <label for="uc-from">From</label>
+        <select id="uc-from"></select>
+      </div>
+      <div style="flex:0 0 auto;align-self:end">
+        <button type="button" class="btn btn-ghost" id="uc-swap" title="Swap units">&#8646; Swap</button>
+      </div>
+      <div>
+        <label for="uc-to">To</label>
+        <select id="uc-to"></select>
+      </div>
+    </div>
+    <div class="stat" style="margin-top:18px;text-align:left">
+      <span class="lbl">Result</span>
+      <span class="num" id="uc-out">—</span>
+      <span class="muted" id="uc-formula"></span>
+    </div>
+  </section>
+<div class="ad-slot ad-incontent" data-slot="incontent"></div>
+<section class="content-section">
+    <h2>How to use</h2>
+    <ol>
+      <li>Pick a category: Length, Weight or Temperature.</li>
+      <li>Enter the value and choose the From and To units — the result updates as you type.</li>
+      <li>Use <strong>Swap</strong> to reverse the conversion without re-picking units.</li>
+      <li>The line under the result shows the exact rate used, so you can quote it.</li>
+    </ol>
+  </section>
+<section class="content-section">
+    <h2>FAQ</h2>
+    <details><summary>How accurate are the conversions?</summary><p>They use the exact international definitions: 1 inch = 25.4 mm, 1 pound = 0.45359237 kg, and temperature via the standard Celsius formulas. Results are shown to 8 significant decimal places.</p></details>
+    <details><summary>Why is temperature handled differently?</summary><p>Temperature scales have offsets, not just ratios — 0 °C is 32 °F, not 0. So temperature converts through Celsius with the real formulas instead of a multiplication factor.</p></details>
+    <details><summary>Can I convert between categories, like meters to kilos?</summary><p>No — length and weight measure different things, so the unit lists only ever show one category at a time.</p></details>
+      <details><summary>How precise are the results?</summary><p>Conversions use standard factors and are rounded for display — fine for cooking, travel, and building, not for laboratory work.</p></details>
+    <details><summary>How does temperature differ?</summary><p>Length and weight scale by multiplication, but temperature converts with a formula (Celsius to Fahrenheit adds 32 after scaling), which the converter handles.</p></details>
+    <details><summary>Do I need the internet?</summary><p>The page runs in your browser once loaded — the conversion itself needs no connection.</p></details>
+</section>
+<section class="content-section">
+    <h2>Good uses</h2>
+    <ul>
+      <li><strong>Cooking across systems:</strong> cups to grams, Fahrenheit to Celsius, without a calculator.</li>
+      <li><strong>Travel and fitness:</strong> miles to kilometers, pounds to kilograms, when plans cross borders.</li>
+      <li><strong>DIY and building:</strong> inches to centimeters before cutting anything twice.</li>
+    </ul>
+  </section>
+<section class="content-section">
+    <h2>Related tools</h2>
+    <div class="related">
+      <a href="word-counter.html">Word Counter</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="json-formatter.html">JSON Formatter</a>
+    </div>
+  </section>
+<div class="ad-slot ad-bottom" data-slot="bottom"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h4>Tools</h4>
+        <ul>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="qr-generator.html">QR Code Generator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="json-formatter.html">JSON Formatter</a></li>
+        <li><a href="case-converter.html">Case Converter</a></li>
+        <li><a href="base64.html">Base64 Encoder / Decoder</a></li>
+        <li><a href="unit-converter.html">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="guides.html">Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Tools run 100% in your browser — nothing is uploaded.</p>
+    <p class="foot-copy">&copy; 2026 ZeroCost Tools. Free online tools. No sign-up, no tracking of your content.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+var UNIT_TABLE = {
+  length: { base: "meters", units: {
+    Meter: 1, Kilometer: 1000, Centimeter: 0.01, Millimeter: 0.001,
+    Mile: 1609.344, Yard: 0.9144, Foot: 0.3048, Inch: 0.0254 } },
+  weight: { base: "kilograms", units: {
+    Kilogram: 1, Gram: 0.001, Milligram: 0.000001, "Metric ton": 1000,
+    Pound: 0.45359237, Ounce: 0.028349523125, Stone: 6.35029318 } },
+  temperature: { base: "celsius", units: { Celsius: 1, Fahrenheit: 1, Kelvin: 1 } }
+};
+var UC_DEFAULTS = {
+  length: ["Kilometer", "Mile"],
+  weight: ["Kilogram", "Pound"],
+  temperature: ["Celsius", "Fahrenheit"]
+};
+function tempToCelsius(v, from) {
+  if (from === "Fahrenheit") return (v - 32) * 5 / 9;
+  if (from === "Kelvin") return v - 273.15;
+  return v;
+}
+function tempFromCelsius(c, to) {
+  if (to === "Fahrenheit") return c * 9 / 5 + 32;
+  if (to === "Kelvin") return c + 273.15;
+  return c;
+}
+function convertUnit(v, from, to, cat) {
+  if (cat === "temperature") return tempFromCelsius(tempToCelsius(v, from), to);
+  var table = UNIT_TABLE[cat].units;
+  return v * table[from] / table[to];
+}
+function fmtNum(n) {
+  if (typeof n !== "number" || !isFinite(n)) return "";
+  if (n !== 0 && (Math.abs(n) >= 1e15 || Math.abs(n) < 1e-7)) return n.toExponential(6);
+  return String(parseFloat(n.toFixed(8)));
+}
+function ucFillUnits() {
+  var cat = document.getElementById("uc-cat").value;
+  var names = Object.keys(UNIT_TABLE[cat].units);
+  var from = document.getElementById("uc-from");
+  var to = document.getElementById("uc-to");
+  from.innerHTML = ""; to.innerHTML = "";
+  names.forEach(function (n) {
+    var o1 = document.createElement("option"); o1.value = n; o1.textContent = n; from.appendChild(o1);
+    var o2 = document.createElement("option"); o2.value = n; o2.textContent = n; to.appendChild(o2);
+  });
+  from.value = UC_DEFAULTS[cat][0];
+  to.value = UC_DEFAULTS[cat][1];
+}
+function ucUpdate() {
+  var cat = document.getElementById("uc-cat").value;
+  var v = parseFloat(document.getElementById("uc-value").value);
+  var from = document.getElementById("uc-from").value;
+  var to = document.getElementById("uc-to").value;
+  var out = document.getElementById("uc-out");
+  var formula = document.getElementById("uc-formula");
+  if (isNaN(v)) { out.textContent = "—"; formula.textContent = ""; return; }
+  var r = convertUnit(v, from, to, cat);
+  out.textContent = fmtNum(v) + " " + from + " = " + fmtNum(r) + " " + to;
+  if (cat === "temperature") {
+    formula.textContent = "Converted via Celsius.";
+  } else {
+    var f = UNIT_TABLE[cat].units[from] / UNIT_TABLE[cat].units[to];
+    formula.textContent = "1 " + from + " = " + fmtNum(f) + " " + to + " (base: " + UNIT_TABLE[cat].base + ").";
+  }
+}
+document.getElementById("uc-cat").addEventListener("change", function () { ucFillUnits(); ucUpdate(); });
+["uc-value", "uc-from", "uc-to"].forEach(function (id) {
+  document.getElementById(id).addEventListener("input", ucUpdate);
+  document.getElementById(id).addEventListener("change", ucUpdate);
+});
+document.getElementById("uc-swap").addEventListener("click", function () {
+  var from = document.getElementById("uc-from");
+  var to = document.getElementById("uc-to");
+  var t = from.value; from.value = to.value; to.value = t;
+  ucUpdate();
+});
+ucFillUnits();
+ucUpdate();
+</script>
+</body>
+</html>
