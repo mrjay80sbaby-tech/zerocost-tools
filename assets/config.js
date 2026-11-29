@@ -20,7 +20,7 @@ window.ZCT_CONFIG = {
   HOUSE_PROMOS: [
     {
       name: "PitchForge",
-      price: "$350 one-time",
+      price: "$97 one-time",
       blurb: "Turn a rough idea into a named, priced offer — positioning, pricing tiers, guarantee and a full sales page, generated in minutes. Complete source code, yours forever.",
       url: "https://jaybaby8.gumroad.com/l/zumnto",
       cta: "Get PitchForge"
@@ -34,35 +34,35 @@ window.ZCT_CONFIG = {
     },
     {
       name: "RecapForge",
-      price: "$29 one-time",
+      price: "$19 one-time",
       blurb: "Paste a meeting transcript and get back a clean summary, the decisions made, action items with owners, and a ready-to-send recap email.",
       url: "https://jaybaby8.gumroad.com/l/recapforge",
       cta: "Get RecapForge"
     },
     {
       name: "LeadForge",
-      price: "$49 one-time",
+      price: "$19 one-time",
       blurb: "A cold outreach system that scores each lead's pain signals first, then writes the personalized pitch and the three follow-ups nobody else sends.",
       url: "https://jaybaby8.gumroad.com/l/leadforge",
       cta: "Get LeadForge"
     },
     {
       name: "ClauseForge",
-      price: "$39 one-time",
+      price: "$19 one-time",
       blurb: "Scan a freelance contract against 21 risky-clause checks and get a 0–100 safety score with the exact lines to push back on before you sign.",
       url: "https://jaybaby8.gumroad.com/l/clauseforge",
       cta: "Get ClauseForge"
     },
     {
       name: "RankForge",
-      price: "$29 one-time",
+      price: "$19 one-time",
       blurb: "Generate SEO articles with a live 0–100 optimization score — write, re-score and tighten until the piece is ready to rank.",
       url: "https://jaybaby8.gumroad.com/l/rankforge",
       cta: "Get RankForge"
     },
     {
       name: "BotForge",
-      price: "$39 one-time",
+      price: "$29 one-time",
       blurb: "Build your own website chatbot and export a ready-to-paste widget. Your bot, your site, no monthly subscription.",
       url: "https://jaybaby8.gumroad.com/l/botforge",
       cta: "Get BotForge"
